@@ -1,0 +1,7 @@
+Morning of Possibilities
+Royal Road arrangement in D major (Gmaj7 – Aadd9 – F#m7 – Bm7).
+Original music composition and arrangement, made for 2027 — The Paths I Chose.
+Recorded with FluidSynth and the TimGM6mb General MIDI instrument soundfont
+(Tim Brechbill, 2004; David Bolton, 2010; GPL-2).
+https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+No samples or musical themes from The Sims or other game soundtracks are used.

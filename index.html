@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#151426"><meta name="description" content="A personal interactive vision novel for 2027."><title>2027 — The Paths I Chose</title><link rel="stylesheet" href="style.css?v=11"></head><body>
+<div id="opening" class="opening" role="dialog" aria-modal="true" aria-label="The Paths I chose 2027 opening">
+<div class="opening-rays" aria-hidden="true"></div>
+<div class="opening-center"><img src="opening-logo.png" class="opening-logo" alt="The Paths I chose 2027" width="1536" height="1024"><p class="opening-caption">A vision novel</p></div>
+<button id="skipOpening" class="opening-skip" type="button">Skip intro</button>
+</div>
+<div class="shell" inert>
+<header><button id="home" class="brand" aria-label="Return to chapter map"><span class="brandmark">✦</span><span>THE PATHS I CHOSE<small>2027 / A VISION NOVEL</small></span></button><div class="top-tools"><span id="progress" class="progress"></span><button id="logBtn" class="small">Journal</button><button id="soundBtn" class="small" aria-pressed="true">Sound: on</button><button id="muteBtn" class="small" title="Change animated typing speed">Text: normal</button></div></header>
+<main id="app" aria-live="polite"></main>
+<footer><span>2027 IS NOT WRITTEN YET.</span><span>YOUR CHOICES ARE THE STORY.</span></footer>
+</div><dialog id="journal"><div class="dialog-head"><h2>Journey journal</h2><button id="closeLog" class="small">Close</button></div><div id="journalContent"></div><button id="reset" class="small danger">Reset story</button></dialog>
+<dialog id="restartConfirm" aria-labelledby="restartTitle"><div class="dialog-head"><h2 id="restartTitle">Restart path?</h2></div><p id="restartDescription"></p><div class="confirm-actions"><button id="cancelRestart" class="small">Cancel</button><button id="confirmRestart" class="primary">Restart</button></div></dialog>
+<audio id="backgroundMusic" loop preload="auto"><source src="morning-of-possibilities-royal-road.ogg" type="audio/ogg"><source src="morning-of-possibilities-royal-road.mp3" type="audio/mpeg"></audio>
+<script src="audio.js?v=7"></script><script src="story.js"></script><script src="game.js?v=11"></script></body></html>
